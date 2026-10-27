@@ -6,7 +6,7 @@ interface CurrentBuildComponentProps {
 
 function CurrentBuildComponent({ component }: CurrentBuildComponentProps) {
   return (
-    <div className="flex items-center gap-3 rounded-lg border border-(--border-color) bg-(--bg-secondary) p-3 transition-colors hover:border-(--primary)">
+    <div className="flex items-center gap-3 rounded-lg border border-(--border-color) bg-(--bg-secondary) p-3 transition-colors hover:border-(--accent)">
       {component.image && (
         <img
           src={component.image}
