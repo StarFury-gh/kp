@@ -42,6 +42,10 @@ function ConstructorPage() {
     });
   };
 
+  const handleBuildClear = () => {
+    setCurrentComponents([]);
+  };
+
   return (
     <div className="grid grid-cols-4 items-start gap-4 p-4">
       <CatalogFilters filters={filters} onFiltersChange={() => setFilters} />
@@ -61,11 +65,14 @@ function ConstructorPage() {
         </div>
       </div>
       {/* current config */}
-      <div className="rounded-lg border border-border bg-bg-sec p-4">
+      <div className="rounded-lg border border-border bg-bg-sec p-2">
         <h3 className="text-lg font-semibold text-tprimary">
           Текущая конфигурация
         </h3>
-        <CurrentBuild components={currentComponents} />
+        <CurrentBuild
+          components={currentComponents}
+          onClear={() => handleBuildClear()}
+        />
       </div>
     </div>
   );
