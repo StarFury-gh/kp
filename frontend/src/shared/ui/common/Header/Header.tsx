@@ -28,7 +28,13 @@ function getLinkClass(active: boolean) {
 
 function BurgerIcon() {
   return (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
       <path d="M4 7H20M4 12H20M4 17H20" stroke="#E0E0E0" strokeWidth="1.5" />
     </svg>
   );
@@ -36,7 +42,13 @@ function BurgerIcon() {
 
 function CloseIcon() {
   return (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
       <path d="M6 6L18 18M18 6L6 18" stroke="#E0E0E0" strokeWidth="1.5" />
     </svg>
   );
@@ -49,7 +61,7 @@ function Header({ cartCount = 0 }: { cartCount?: number }) {
   const closeMenu = () => setMenuOpen(false);
 
   return (
-    <header className="relative z-50 flex h-[88px] w-full items-center justify-between border-b border-border bg-bg-sec px-6 md:px-12 lg:px-16">
+    <header className="relative z-50 flex h-22 w-full items-center justify-between border-b border-border bg-bg-sec px-6 md:px-12 lg:px-16">
       <BrandLogo compact />
 
       {/* навигационные ссылки (десктоп) */}
@@ -101,7 +113,7 @@ function Header({ cartCount = 0 }: { cartCount?: number }) {
       {/* подложка: тап вне меню закрывает его */}
       {menuOpen && (
         <div
-          className="fixed inset-x-0 top-[88px] bottom-0 z-40 bg-tblack/50 md:hidden"
+          className="fixed inset-x-0 top-22 bottom-0 z-40 bg-tblack/50 md:hidden"
           onClick={closeMenu}
         />
       )}
