@@ -56,6 +56,14 @@ function CurrentBuild(props: CurrentBuildProps) {
           Очистить
         </Button>
       ) : null}
+      {missingComponents.length === 0 ? (
+        <div className="flex flex-row justify-between gap-3">
+          <Button className="flex-1">Сохранить</Button>
+          <Button className="flex-1" variant="secondary">
+            Экспорт
+          </Button>
+        </div>
+      ) : null}
     </div>
   );
 }
