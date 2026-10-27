@@ -5,7 +5,11 @@ import {
   BuildSteps,
   CatalogFilters,
 } from "@/shared/ui";
-import type { Component, ComponentType } from "@/shared/types";
+import type {
+  Component,
+  ComponentType,
+  PcComponentsFilters,
+} from "@/shared/types";
 import { useState } from "react";
 
 const buildingSteps: ComponentType[] = [
@@ -23,7 +27,9 @@ function ConstructorPage() {
   const [currentStep, setCurrentStep] = useState<ComponentType>(
     buildingSteps[0],
   );
-  const [filters, setFilters] = useState({ type: currentStep });
+  const [filters, setFilters] = useState({
+    type: currentStep,
+  } as PcComponentsFilters);
 
   const onStepChange = (step: ComponentType) => {
     setCurrentStep(step);
@@ -46,9 +52,13 @@ function ConstructorPage() {
     setCurrentComponents([]);
   };
 
+  const handleFiltersChange = (newFilters: PcComponentsFilters) => {
+    setFilters((prev) => ({ ...prev, ...newFilters }));
+  };
+
   return (
     <div className="grid grid-cols-4 items-start gap-4 p-4">
-      <CatalogFilters filters={filters} onFiltersChange={() => setFilters} />
+      <CatalogFilters filters={filters} onFiltersChange={handleFiltersChange} />
       <div className="col-span-2">
         {/* items */}
         <BuildSteps
