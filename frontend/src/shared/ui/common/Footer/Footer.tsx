@@ -72,7 +72,7 @@ function Footer() {
         ))}
       </div>
 
-      {/* нижняя строка */}
+      {/* bottom row */}
       <div className="flex items-start justify-between border-t border-border pt-6">
         <p className="text-sm text-tsecondary">
           © {new Date().getFullYear()} PCCraft
