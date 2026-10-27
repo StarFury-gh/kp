@@ -87,7 +87,7 @@ function RegisterForm(props: RegisterFormProps) {
         />
       </div>
 
-      {/* Опции формы */}
+      {/* form options */}
       <label className="flex cursor-pointer items-start gap-2">
         <Checkbox checked={props.agree} onChange={props.onAgreeChange} />
         <span className="text-sm text-tsecondary">
@@ -117,7 +117,7 @@ function RegisterForm(props: RegisterFormProps) {
         <div className="h-px flex-1 bg-border" />
       </div>
 
-      {/* Соцсети */}
+      {/* social buttons */}
       <div className="flex w-full items-start gap-4">
         {socialProviders.map((provider) => (
           <button
