@@ -8,7 +8,7 @@
   }
 }
 
-/* Токены дизайн-системы из Figma (styles "PC/...") */
+/* Design system tokens from Figma (styles "PC/...") */
 :root {
   --bg-primary: #1a1a1a; /* PC/Background */
   --bg-secondary: #262626; /* PC/Surface */
@@ -58,7 +58,7 @@
   --color-primary-shadow: var(--shadow-color);
 }
 
-/* Типографика дизайн-системы (PC/Inter/Semi Bold/48 и PC/Inter/Semi Bold/28) */
+/* Design system typography (PC/Inter/Semi Bold/48 and PC/Inter/Semi Bold/28) */
 @layer components {
   .heading-xl {
     @apply text-[48px] font-semibold leading-[1.2] tracking-[-1.5px] text-tprimary;

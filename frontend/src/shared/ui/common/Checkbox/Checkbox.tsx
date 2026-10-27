@@ -6,9 +6,9 @@ interface CheckboxProps {
   disabled?: boolean;
 }
 
-/* Видовой квадрат: не отмечен — серая рамка, отмечен — зелёный с галочкой.
-   Переключение мгновенное и через overflow-hidden, чтобы подсветка не проступала
-   по кадрам прозрачности. */
+/* Check square: unchecked — gray border, checked — green with checkmark.
+   Toggling is instant and uses overflow-hidden so the highlight doesn't leak
+   across the opacity transition frames. */
 function Checkbox({ checked, onChange, disabled = false }: CheckboxProps) {
   return (
     <span

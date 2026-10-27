@@ -24,7 +24,7 @@ function LoginForm(props: LoginFormProps) {
       onSubmit={props.onSubmit}
       className="flex w-full max-w-[400px] flex-col gap-6 rounded-2xl border border-border bg-bg-sec p-8"
     >
-      {/* Заголовок формы */}
+      {/* form heading */}
       <div className="flex flex-col items-start gap-4">
         <img src="/icons/PersonIcon.svg" alt="" />
         <h2 className="heading-lg">Войти в аккаунт</h2>
@@ -33,7 +33,7 @@ function LoginForm(props: LoginFormProps) {
         </p>
       </div>
 
-      {/* Поля формы */}
+      {/* form fields */}
       <div className="flex w-full flex-col gap-4">
         <Input
           type="email"
@@ -53,7 +53,7 @@ function LoginForm(props: LoginFormProps) {
         />
       </div>
 
-      {/* Опции формы */}
+      {/* form options */}
       <div className="flex items-center justify-between">
         <label className="flex cursor-pointer items-center gap-2">
           <Checkbox
@@ -75,7 +75,7 @@ function LoginForm(props: LoginFormProps) {
         Войти
       </Button>
 
-      {/* Ссылка на регистрацию */}
+      {/* registration link */}
       <p className="flex w-full justify-center gap-2 text-xs">
         <span className="text-tsecondary">Нет аккаунта?</span>
         <Link
@@ -86,14 +86,14 @@ function LoginForm(props: LoginFormProps) {
         </Link>
       </p>
 
-      {/* Разделитель соцсетей */}
+      {/* social divider */}
       <div className="flex w-full items-center gap-4">
         <div className="h-px flex-1 bg-border" />
         <p className="text-xs text-tsecondary">или войти через</p>
         <div className="h-px flex-1 bg-border" />
       </div>
 
-      {/* Соцсети */}
+      {/* social buttons */}
       <div className="flex w-full items-start gap-4">
         {socialProviders.map((provider) => (
           <button
