@@ -1,0 +1,21 @@
+// use prisma-8
+enum Role {
+    Admin = "admin"
+    User = "user"
+}
+
+model User {
+  id        Int                @id @default(autoincrement())
+  email     String             @unique
+  createdAt DateTime           @default(now()) @onCreate(now())
+  role Role
+}
+
+model Post {
+  id        Int                @id @default(autoincrement())
+  title     String
+  content   String?
+  author    User               @relation(fields: [authorId], references: [id])
+  authorId  Int
+  createdAt DateTime           @default(now()) @onCreate(now())
+}
