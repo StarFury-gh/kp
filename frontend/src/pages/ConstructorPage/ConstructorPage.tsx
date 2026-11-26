@@ -10,7 +10,7 @@ import type {
   ComponentType,
   PcComponentsFilters,
 } from "@/shared/types";
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 const buildingSteps: ComponentType[] = [
   "видеокарта",
@@ -23,6 +23,8 @@ const buildingSteps: ComponentType[] = [
 function ConstructorPage() {
   const { components } = useComponents();
 
+  const currentBuildRef = useRef<HTMLDivElement>(null);
+
   const [currentComponents, setCurrentComponents] = useState<Component[]>([]);
   const [currentStep, setCurrentStep] = useState<ComponentType>(
     buildingSteps[0],
@@ -31,12 +33,20 @@ function ConstructorPage() {
     type: currentStep,
   } as PcComponentsFilters);
 
+  const moveToTop = () => {
+    if (currentBuildRef.current !== null) {
+      currentBuildRef.current.scrollIntoView();
+    }
+  };
+
   const onStepChange = (step: ComponentType) => {
+    moveToTop();
     setCurrentStep(step);
     setFilters((prev) => ({ ...prev, type: step }));
   };
 
   const onAddComponent = (c: Component) => {
+    moveToTop();
     setCurrentComponents((prev) => {
       const existingIndex = prev.findIndex((comp) => comp.type === c.type);
       if (existingIndex !== -1) {
@@ -57,9 +67,14 @@ function ConstructorPage() {
   };
 
   return (
-    <div className="grid grid-cols-4 items-start gap-4 p-4">
-      <CatalogFilters filters={filters} onFiltersChange={handleFiltersChange} />
-      <div className="col-span-2">
+    <div className="flex flex-col md:flex-row order-1 gap-8 p-4">
+      <div className="flex-1">
+        <CatalogFilters
+          filters={filters}
+          onFiltersChange={handleFiltersChange}
+        />
+      </div>
+      <div className="flex-2 sm:order-2 order-3">
         {/* items */}
         <BuildSteps
           steps={buildingSteps}
@@ -75,7 +90,10 @@ function ConstructorPage() {
         </div>
       </div>
       {/* current config */}
-      <div className="rounded-lg border border-border bg-bg-sec p-2">
+      <div
+        className="rounded-lg order-2 border border-border bg-bg-sec p-2 h-fit w-80"
+        ref={currentBuildRef}
+      >
         <h3 className="text-lg font-semibold text-tprimary">
           Текущая конфигурация
         </h3>

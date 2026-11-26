@@ -24,7 +24,7 @@ function CurrentBuild(props: CurrentBuildProps) {
   );
 
   return (
-    <div className="mt-2 flex flex-col gap-2 overflow-y-auto p-4">
+    <div className="mt-2 flex flex-col h-fit gap-2 overflow-y-auto p-4">
       {props.components.length === 0 ? (
         <div className="flex flex-col gap-2">
           {neededComponents.map((mc) => (

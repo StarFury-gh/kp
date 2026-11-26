@@ -16,14 +16,14 @@ const stepLabels: Record<ComponentType, string> = {
 
 function BuildSteps(props: BuildStepsProps) {
   return (
-    <div className="mb-4 grid grid-cols-5 gap-2">
+    <div className="mb-4 flex flex-col md:flex-row gap-2">
       {props.steps.map((step) => {
         const isActive = step === props.current;
         return (
           <button
             key={step}
             onClick={() => props.onStepChange(step)}
-            className={`flex h-14 flex-col items-start justify-center rounded-lg border px-3 text-left transition-colors ${
+            className={`flex flex-1 h-14 flex-col items-start justify-center rounded-lg border py-3 px-3 text-left transition-colors ${
               isActive
                 ? "border-primary bg-bg-sec"
                 : "border-border bg-bg-sec hover:border-primary/50"

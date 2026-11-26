@@ -9,9 +9,7 @@ interface HeaderLink {
   to?: string;
 }
 
-/* Navigation. Items without a route are displayed as placeholders */
 const NavLinks: HeaderLink[] = [
-  { title: "Каталог", to: "/catalog" },
   { title: "Собрать ПК", to: "/constructor" },
   { title: "О нас", to: "/about" },
   { title: "Поддержка" },

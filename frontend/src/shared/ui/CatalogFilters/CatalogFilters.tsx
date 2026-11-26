@@ -20,14 +20,12 @@ const manufacturers: Manufacturer[] = [
   "be quiet!",
 ];
 
-function CatalogFilters({
-  filters,
-  onFiltersChange,
-}: CatalogFiltersProps) {
+function CatalogFilters({ filters, onFiltersChange }: CatalogFiltersProps) {
   const handleManufacturerChange = (manufacturer: Manufacturer) => {
     onFiltersChange({
       ...filters,
-      manufacturer: filters.manufacturer === manufacturer ? undefined : manufacturer,
+      manufacturer:
+        filters.manufacturer === manufacturer ? undefined : manufacturer,
     });
   };
 
