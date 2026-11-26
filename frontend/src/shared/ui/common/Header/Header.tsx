@@ -9,9 +9,7 @@ interface HeaderLink {
   to?: string;
 }
 
-/* Навигация. Пункты без маршрута пока отображаются как заглушки */
 const NavLinks: HeaderLink[] = [
-  { title: "Каталог", to: "/catalog" },
   { title: "Собрать ПК", to: "/constructor" },
   { title: "О нас", to: "/about" },
   { title: "Поддержка" },
@@ -28,7 +26,13 @@ function getLinkClass(active: boolean) {
 
 function BurgerIcon() {
   return (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
       <path d="M4 7H20M4 12H20M4 17H20" stroke="#E0E0E0" strokeWidth="1.5" />
     </svg>
   );
@@ -36,7 +40,13 @@ function BurgerIcon() {
 
 function CloseIcon() {
   return (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
       <path d="M6 6L18 18M18 6L6 18" stroke="#E0E0E0" strokeWidth="1.5" />
     </svg>
   );
@@ -52,7 +62,6 @@ function Header({ cartCount = 0 }: { cartCount?: number }) {
     <header className="relative z-50 flex h-[88px] w-full items-center justify-between border-b border-border bg-bg-sec px-6 md:px-12 lg:px-16">
       <BrandLogo compact />
 
-      {/* навигационные ссылки (десктоп) */}
       <nav className="hidden md:block">
         <ul className="flex gap-10">
           {NavLinks.map((link) =>
@@ -85,7 +94,6 @@ function Header({ cartCount = 0 }: { cartCount?: number }) {
           Войти
         </Button>
 
-        {/* бургер (мобильные) */}
         <button
           type="button"
           onClick={() => setMenuOpen((open) => !open)}
@@ -98,7 +106,6 @@ function Header({ cartCount = 0 }: { cartCount?: number }) {
         </button>
       </div>
 
-      {/* подложка: тап вне меню закрывает его */}
       {menuOpen && (
         <div
           className="fixed inset-x-0 top-[88px] bottom-0 z-40 bg-tblack/50 md:hidden"
@@ -106,7 +113,6 @@ function Header({ cartCount = 0 }: { cartCount?: number }) {
         />
       )}
 
-      {/* мобильное меню */}
       {menuOpen && (
         <nav
           id="mobile-nav"

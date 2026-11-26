@@ -1,6 +1,7 @@
 import type { Component, ComponentType } from "@/shared/types";
 import CurrentBuildComponent from "../CurrentBuildComponent";
 import NeededComponent from "../NeededComponent";
+import Button from "../../common/Button";
 
 const neededComponents: ComponentType[] = [
   "процессор",
@@ -22,7 +23,7 @@ function CurrentBuild(props: CurrentBuildProps) {
   );
 
   return (
-    <div className="mt-2 flex h-[600px] flex-col gap-2 overflow-y-auto">
+    <div className="mt-2 flex h-content flex-col gap-2 overflow-y-auto">
       {props.components.length === 0 ? (
         <div className="flex flex-col gap-2">
           {neededComponents.map((mc) => (
@@ -49,6 +50,11 @@ function CurrentBuild(props: CurrentBuildProps) {
         Итоговая цена:{" "}
         {props.components.reduce((acc, item) => acc + item.price, 0)}₽
       </p>
+      {missingComponents.length === 0 ? (
+        <Button>Сохранить</Button>
+      ) : (
+        <Button>Очистить</Button>
+      )}
     </div>
   );
 }
