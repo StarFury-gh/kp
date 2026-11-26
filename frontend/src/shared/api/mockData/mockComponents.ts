@@ -1,7 +1,7 @@
 import { type Component } from "@/shared/types";
 
 export const MockComponents: Component[] = [
-  // Процессоры
+  // Processors
   {
     id: 1,
     name: "Intel Core i3",
@@ -26,7 +26,7 @@ export const MockComponents: Component[] = [
     price: 32000,
     image: undefined,
   },
-  // Видеокарты
+  // Graphics cards
   {
     id: 4,
     name: "AMD Radeon RX 5500 XT",
@@ -51,7 +51,7 @@ export const MockComponents: Component[] = [
     price: 160000,
     image: undefined,
   },
-  // Оперативная память
+  // RAM
   {
     id: 7,
     name: "Kingston Fury Beast 8GB DDR4",
@@ -76,7 +76,7 @@ export const MockComponents: Component[] = [
     price: 14500,
     image: undefined,
   },
-  // Жёсткие диски
+  // Storage drives
   {
     id: 10,
     name: "Samsung 870 EVO 250GB SSD",
@@ -101,7 +101,7 @@ export const MockComponents: Component[] = [
     price: 12000,
     image: undefined,
   },
-  // Блоки питания
+  // Power supplies
   {
     id: 13,
     name: "Corsair CV450 450W",

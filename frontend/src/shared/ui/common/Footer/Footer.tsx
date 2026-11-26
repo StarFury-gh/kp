@@ -52,7 +52,7 @@ function Footer() {
           </div>
         </div>
 
-        {/* колонки ссылок */}
+        {/* link columns */}
         {FooterColumns.map((column) => (
           <div key={column.title} className="flex flex-1 flex-col gap-4">
             <p className="text-base text-tprimary">{column.title}</p>
@@ -72,7 +72,7 @@ function Footer() {
         ))}
       </div>
 
-      {/* нижняя строка */}
+      {/* bottom row */}
       <div className="flex items-start justify-between border-t border-border pt-6">
         <p className="text-sm text-tsecondary">
           © {new Date().getFullYear()} PCCraft

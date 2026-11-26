@@ -33,7 +33,7 @@ function RegisterForm(props: RegisterFormProps) {
       onSubmit={props.onSubmit}
       className="flex w-full max-w-[400px] flex-col gap-6 rounded-2xl border border-border bg-bg-sec p-8"
     >
-      {/* Заголовок формы */}
+      {/* form heading */}
       <div className="flex flex-col items-start gap-4">
         <img src="/icons/CreatePersonIcon.svg" alt="" />
         <h2 className="heading-lg">Создать аккаунт</h2>
@@ -42,7 +42,7 @@ function RegisterForm(props: RegisterFormProps) {
         </p>
       </div>
 
-      {/* Поля формы */}
+      {/* form fields */}
       <div className="flex w-full flex-col gap-4">
         <Input
           type="text"
@@ -69,7 +69,7 @@ function RegisterForm(props: RegisterFormProps) {
             value={props.password}
             onChange={props.onPasswordChange}
           />
-          {/* индикатор надёжности пароля */}
+          {/* password strength indicator */}
           <div className="flex w-full gap-2">
             {strengthSegments.map((segment) => (
               <div key={segment} className="h-1 flex-1 rounded-lg bg-border" />
@@ -87,7 +87,7 @@ function RegisterForm(props: RegisterFormProps) {
         />
       </div>
 
-      {/* Опции формы */}
+      {/* form options */}
       <label className="flex cursor-pointer items-start gap-2">
         <Checkbox checked={props.agree} onChange={props.onAgreeChange} />
         <span className="text-sm text-tsecondary">
@@ -99,7 +99,7 @@ function RegisterForm(props: RegisterFormProps) {
         Зарегистрироваться
       </Button>
 
-      {/* Ссылка на вход */}
+      {/* login link */}
       <p className="flex w-full justify-center gap-2 text-xs">
         <span className="text-tsecondary">Уже есть аккаунт?</span>
         <Link
@@ -110,14 +110,14 @@ function RegisterForm(props: RegisterFormProps) {
         </Link>
       </p>
 
-      {/* Разделитель соцсетей */}
+      {/* social divider */}
       <div className="flex w-full items-center gap-4">
         <div className="h-px flex-1 bg-border" />
         <p className="text-xs text-tprimary">или</p>
         <div className="h-px flex-1 bg-border" />
       </div>
 
-      {/* Соцсети */}
+      {/* social buttons */}
       <div className="flex w-full items-start gap-4">
         {socialProviders.map((provider) => (
           <button

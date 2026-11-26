@@ -7,7 +7,7 @@ function AboutHeroSection() {
   return (
     <section className="flex flex-col items-start gap-12 lg:flex-row lg:items-center lg:gap-16">
       <div className="flex flex-1 flex-col items-start gap-8">
-        {/* маркер секции */}
+        {/* section marker */}
         <div className="flex items-center gap-2">
           <div className="h-0.5 w-8 bg-primary" />
           <p className="font-mono text-xs text-tsecondary">01 / 04</p>
@@ -34,7 +34,7 @@ function AboutHeroSection() {
         </div>
       </div>
 
-      {/* фото мастерской */}
+      {/* workshop photo */}
       <div className="w-full overflow-hidden rounded-2xl border border-border lg:w-[576px]">
         <img
           src="/photos/about-workshop.jpg"

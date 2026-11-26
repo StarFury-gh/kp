@@ -9,7 +9,9 @@ interface HeaderLink {
   to?: string;
 }
 
+/* Navigation. Items without a route are displayed as placeholders */
 const NavLinks: HeaderLink[] = [
+  { title: "Каталог", to: "/catalog" },
   { title: "Собрать ПК", to: "/constructor" },
   { title: "О нас", to: "/about" },
   { title: "Поддержка" },
@@ -59,9 +61,10 @@ function Header({ cartCount = 0 }: { cartCount?: number }) {
   const closeMenu = () => setMenuOpen(false);
 
   return (
-    <header className="relative z-50 flex h-[88px] w-full items-center justify-between border-b border-border bg-bg-sec px-6 md:px-12 lg:px-16">
+    <header className="relative z-50 flex h-22 w-full items-center justify-between border-b border-border bg-bg-sec px-6 md:px-12 lg:px-16">
       <BrandLogo compact />
 
+      {/* navigation links (desktop) */}
       <nav className="hidden md:block">
         <ul className="flex gap-10">
           {NavLinks.map((link) =>
@@ -94,6 +97,7 @@ function Header({ cartCount = 0 }: { cartCount?: number }) {
           Войти
         </Button>
 
+        {/* burger (mobile) */}
         <button
           type="button"
           onClick={() => setMenuOpen((open) => !open)}
@@ -106,13 +110,15 @@ function Header({ cartCount = 0 }: { cartCount?: number }) {
         </button>
       </div>
 
+      {/* overlay: tap outside the menu closes it */}
       {menuOpen && (
         <div
-          className="fixed inset-x-0 top-[88px] bottom-0 z-40 bg-tblack/50 md:hidden"
+          className="fixed inset-x-0 top-22 bottom-0 z-40 bg-tblack/50 md:hidden"
           onClick={closeMenu}
         />
       )}
 
+      {/* mobile menu */}
       {menuOpen && (
         <nav
           id="mobile-nav"
