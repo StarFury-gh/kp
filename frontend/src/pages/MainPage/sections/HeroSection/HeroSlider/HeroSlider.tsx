@@ -17,12 +17,12 @@ const slides: HeroSlide[] = [
   {
     id: "hero-2",
     title: "Системный блок для работы с графикой",
-    photo: "/photos/hero-pc.jpg",
+    photo: "/photos/hero-pc-office.jpg",
   },
   {
     id: "hero-3",
     title: "Системный блок для повседневной работы",
-    photo: "/photos/hero-pc.jpg",
+    photo: "/photos/hero-pc-daily.jpg",
   },
 ];
 
