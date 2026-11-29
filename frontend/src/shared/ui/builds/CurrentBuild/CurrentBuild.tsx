@@ -13,11 +13,18 @@ const neededComponents: ComponentType[] = [
 
 interface CurrentBuildProps {
   components: Component[];
+  currentStep?: ComponentType;
   onClear?: () => void;
+  onComponentClick?: (type: ComponentType) => void;
 }
 
-function CurrentBuild(props: CurrentBuildProps) {
-  const addedTypes = new Set(props.components.map((c) => c.type.toLowerCase()));
+function CurrentBuild({
+  components,
+  currentStep,
+  onClear,
+  onComponentClick,
+}: CurrentBuildProps) {
+  const addedTypes = new Set(components.map((c) => c.type.toLowerCase()));
 
   const missingComponents = neededComponents.filter(
     (nc) => !addedTypes.has(nc.toLowerCase() as ComponentType),
@@ -25,10 +32,15 @@ function CurrentBuild(props: CurrentBuildProps) {
 
   return (
     <div className="mt-2 flex flex-col h-fit gap-2 overflow-y-auto p-4">
-      {props.components.length === 0 ? (
+      {components.length === 0 ? (
         <div className="flex flex-col gap-2">
           {neededComponents.map((mc) => (
-            <NeededComponent key={mc} type={mc} />
+            <NeededComponent
+              key={mc}
+              type={mc}
+              currentStep={currentStep}
+              onClick={onComponentClick}
+            />
           ))}
         </div>
       ) : (
@@ -36,12 +48,17 @@ function CurrentBuild(props: CurrentBuildProps) {
           {missingComponents.length > 0 && (
             <div className="flex flex-col gap-2">
               {missingComponents.map((mc) => (
-                <NeededComponent key={mc} type={mc} />
+                <NeededComponent
+                  key={mc}
+                  type={mc}
+                  currentStep={currentStep}
+                  onClick={onComponentClick}
+                />
               ))}
             </div>
           )}
 
-          {props.components.map((c) => (
+          {components.map((c) => (
             <CurrentBuildComponent key={c.id} component={c} />
           ))}
         </>
@@ -49,10 +66,10 @@ function CurrentBuild(props: CurrentBuildProps) {
 
       <p className="text-tsecondary">
         Итоговая цена:{" "}
-        {props.components.reduce((acc, item) => acc + item.price, 0)}₽
+        {components.reduce((acc, item) => acc + item.price, 0)}₽
       </p>
-      {props.components.length > 0 ? (
-        <Button variant="danger" onClick={props.onClear}>
+      {components.length > 0 ? (
+        <Button variant="danger" onClick={onClear}>
           Очистить
         </Button>
       ) : null}

@@ -74,11 +74,19 @@ function CatalogFilters({ filters, onFiltersChange }: CatalogFiltersProps) {
 
       <div>
         <h4 className="mb-2 text-sm font-medium text-tprimary">Цена, ₽</h4>
-        <div className="flex flex-col gap-3">
+        <div className="flex flex-col gap-4">
           <div className="flex flex-col gap-1">
-            <span className="text-xs text-tsecondary">
-              От: {filters.priceRange?.min ?? 0}
-            </span>
+            <span className="text-xs text-tsecondary">От</span>
+            <input
+              type="number"
+              min={0}
+              max={200000}
+              step={1000}
+              placeholder="0"
+              value={filters.priceRange?.min ?? ""}
+              onChange={(e) => handlePriceChange("min", e.target.value)}
+              className="w-full rounded-md border border-border bg-bg-primary px-3 py-2 text-sm text-tprimary placeholder:text-tsecondary outline-none transition-colors focus:border-primary"
+            />
             <input
               type="range"
               min={0}
@@ -90,9 +98,17 @@ function CatalogFilters({ filters, onFiltersChange }: CatalogFiltersProps) {
             />
           </div>
           <div className="flex flex-col gap-1">
-            <span className="text-xs text-tsecondary">
-              До: {filters.priceRange?.max ?? 200000}
-            </span>
+            <span className="text-xs text-tsecondary">До</span>
+            <input
+              type="number"
+              min={0}
+              max={200000}
+              step={1000}
+              placeholder="200000"
+              value={filters.priceRange?.max ?? ""}
+              onChange={(e) => handlePriceChange("max", e.target.value)}
+              className="w-full rounded-md border border-border bg-bg-primary px-3 py-2 text-sm text-tprimary placeholder:text-tsecondary outline-none transition-colors focus:border-primary"
+            />
             <input
               type="range"
               min={0}

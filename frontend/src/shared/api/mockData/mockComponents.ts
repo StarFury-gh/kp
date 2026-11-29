@@ -16,7 +16,7 @@ export const MockComponents: Component[] = [
     type: "процессор",
     manufacturer: "Intel",
     price: 22000,
-    image: "/photos/intelCorei5.jpeg",
+    image: "/photos/placeholder.png",
   },
   {
     id: 3,
@@ -24,7 +24,7 @@ export const MockComponents: Component[] = [
     type: "процессор",
     manufacturer: "AMD",
     price: 32000,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
   // Graphics cards
   {
@@ -33,7 +33,7 @@ export const MockComponents: Component[] = [
     type: "видеокарта",
     manufacturer: "AMD",
     price: 25000,
-    image: "/photos/rx5500.jpeg",
+    image: "/photos/placeholder.png",
   },
   {
     id: 5,
@@ -41,7 +41,7 @@ export const MockComponents: Component[] = [
     type: "видеокарта",
     manufacturer: "Nvidia",
     price: 38000,
-    image: "/photos/rtx4060.jpeg",
+    image: "/photos/placeholder.png",
   },
   {
     id: 6,
@@ -49,7 +49,7 @@ export const MockComponents: Component[] = [
     type: "видеокарта",
     manufacturer: "Nvidia",
     price: 160000,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
   // RAM
   {
@@ -58,7 +58,7 @@ export const MockComponents: Component[] = [
     type: "оперативная память",
     manufacturer: "Kingston",
     price: 3500,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
   {
     id: 8,
@@ -66,7 +66,7 @@ export const MockComponents: Component[] = [
     type: "оперативная память",
     manufacturer: "G.Skill",
     price: 8200,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
   {
     id: 9,
@@ -74,7 +74,7 @@ export const MockComponents: Component[] = [
     type: "оперативная память",
     manufacturer: "Corsair",
     price: 14500,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
   // Storage drives
   {
@@ -83,7 +83,7 @@ export const MockComponents: Component[] = [
     type: "жёсткий диск",
     manufacturer: "Samsung",
     price: 4200,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
   {
     id: 11,
@@ -91,7 +91,7 @@ export const MockComponents: Component[] = [
     type: "жёсткий диск",
     manufacturer: "WD",
     price: 5800,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
   {
     id: 12,
@@ -99,7 +99,7 @@ export const MockComponents: Component[] = [
     type: "жёсткий диск",
     manufacturer: "Samsung",
     price: 12000,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
   // Power supplies
   {
@@ -108,7 +108,7 @@ export const MockComponents: Component[] = [
     type: "блок питания",
     manufacturer: "Corsair",
     price: 4500,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
   {
     id: 14,
@@ -116,7 +116,7 @@ export const MockComponents: Component[] = [
     type: "блок питания",
     manufacturer: "Seasonic",
     price: 9800,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
   {
     id: 15,
@@ -124,6 +124,6 @@ export const MockComponents: Component[] = [
     type: "блок питания",
     manufacturer: "be quiet!",
     price: 22000,
-    image: undefined,
+    image: "/photos/placeholder.png",
   },
 ];

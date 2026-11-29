@@ -1,10 +1,5 @@
 import useComponents from "@/shared/hooks/useComponents";
-import {
-  PcComponentsList,
-  CurrentBuild,
-  BuildSteps,
-  CatalogFilters,
-} from "@/shared/ui";
+import { PcComponentsList, CurrentBuild, CatalogFilters } from "@/shared/ui";
 import type {
   Component,
   ComponentType,
@@ -12,23 +7,13 @@ import type {
 } from "@/shared/types";
 import { useRef, useState } from "react";
 
-const buildingSteps: ComponentType[] = [
-  "видеокарта",
-  "процессор",
-  "блок питания",
-  "жёсткий диск",
-  "оперативная память",
-];
-
 function ConstructorPage() {
   const { components } = useComponents();
 
   const currentBuildRef = useRef<HTMLDivElement>(null);
 
   const [currentComponents, setCurrentComponents] = useState<Component[]>([]);
-  const [currentStep, setCurrentStep] = useState<ComponentType>(
-    buildingSteps[0],
-  );
+  const [currentStep, setCurrentStep] = useState<ComponentType>("процессор");
   const [filters, setFilters] = useState({
     type: currentStep,
   } as PcComponentsFilters);
@@ -76,11 +61,6 @@ function ConstructorPage() {
       </div>
       <div className="flex-2 sm:order-2 order-3">
         {/* items */}
-        <BuildSteps
-          steps={buildingSteps}
-          current={currentStep}
-          onStepChange={onStepChange}
-        />
         <div>
           <PcComponentsList
             components={components}
@@ -99,7 +79,9 @@ function ConstructorPage() {
         </h3>
         <CurrentBuild
           components={currentComponents}
+          currentStep={currentStep}
           onClear={() => handleBuildClear()}
+          onComponentClick={onStepChange}
         />
       </div>
     </div>
