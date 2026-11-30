@@ -1,3 +1,8 @@
+import AdvantageCheck from "/icons/AdvantageCheck.svg";
+import AdvantageCubes from "/icons/AdvantageCubes.svg";
+import AdvantagePlus from "/icons/AdvantagePlus.svg";
+import AdvantageArrow from "/icons/AdvantageArrow.svg";
+
 interface Advantage {
   index: string;
   title: string;
@@ -9,7 +14,7 @@ const advantages: Advantage[] = [
   {
     index: "01",
     title: "Под ваши задачи",
-    icon: "/icons/AdvantageCheck.svg",
+    icon: AdvantageCheck,
     paragraphs: [
       "Выбираем комплектующие под игры, работу и творчество.",
       "От базовой сборки до мощной рабочей станции.",
@@ -18,7 +23,7 @@ const advantages: Advantage[] = [
   {
     index: "02",
     title: "Понятные характеристики",
-    icon: "/icons/AdvantageCubes.svg",
+    icon: AdvantageCubes,
     paragraphs: [
       "Ядра, потоки, частоты и объём памяти — всё в одном месте.",
       "Без лишних обещаний и технического шума.",
@@ -27,7 +32,7 @@ const advantages: Advantage[] = [
   {
     index: "03",
     title: "Сохранённые сборки",
-    icon: "/icons/AdvantagePlus.svg",
+    icon: AdvantagePlus,
     paragraphs: [
       "Соберите конфигурацию и вернитесь к ней позже.",
       "Удобно сравнивать варианты и дорабатывать состав.",
@@ -36,7 +41,7 @@ const advantages: Advantage[] = [
   {
     index: "04",
     title: "Всё в одном месте",
-    icon: "/icons/AdvantageArrow.svg",
+    icon: AdvantageArrow,
     paragraphs: [
       "Процессоры, видеокарты, память и корпуса — в одной витрине.",
       "Быстрый просмотр, сравнение и переход к сборке.",

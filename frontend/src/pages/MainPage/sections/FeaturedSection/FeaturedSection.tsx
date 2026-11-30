@@ -2,6 +2,10 @@ import { useNavigate } from "react-router-dom";
 
 import { Button } from "@/shared/ui";
 
+import cpuAmdRyen from "/photos/cpu-amd-ryzen.jpg";
+import gpuMsiRtx from "/photos/gpu-msi-rtx.jpg";
+import ramKingston from "/photos/ram-kingston.jpg";
+
 interface FeaturedProduct {
   name: string;
   specs: string;
@@ -14,19 +18,19 @@ const products: FeaturedProduct[] = [
     name: "AMD Ryzen 5 7600",
     specs: "6 ядер · 12 потоков · AM5",
     price: "17 990 ₽",
-    photo: "/photos/cpu-amd-ryzen.jpg",
+    photo: cpuAmdRyen,
   },
   {
     name: "MSI GeForce RTX 4060 VENTUS 2X 8G OC",
     specs: "8 ГБ GDDR6",
     price: "34 990 ₽",
-    photo: "/photos/gpu-msi-rtx.jpg",
+    photo: gpuMsiRtx,
   },
   {
     name: "Kingston FURY Beast 32 ГБ DDR5-6000",
     specs: "2×16 ГБ",
     price: "11 990 ₽",
-    photo: "/photos/ram-kingston.jpg",
+    photo: ramKingston,
   },
 ];
 

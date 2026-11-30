@@ -1,12 +1,12 @@
 import { Button } from "@shared/ui";
 import type { Component } from "@/shared/types";
 
+import placeholder from "/photos/placeholder.png";
+
 interface PcComponentCardProps {
   component: Component;
   onAdd?: (c: Component) => void;
 }
-
-const PlaceHolderPath = "/photos/placeholder.png";
 
 function PcComponentCard(props: PcComponentCardProps) {
   const price = new Intl.NumberFormat("ru-RU").format(props.component.price);
@@ -18,7 +18,7 @@ function PcComponentCard(props: PcComponentCardProps) {
     >
       <img
         className="h-60 w-full rounded-lg object-cover"
-        src={props.component.image || PlaceHolderPath}
+        src={props.component.image || placeholder}
         alt={props.component.name}
         loading="lazy"
       />

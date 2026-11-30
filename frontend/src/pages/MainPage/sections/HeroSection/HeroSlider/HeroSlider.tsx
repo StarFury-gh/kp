@@ -1,5 +1,9 @@
 import { useEffect, useState } from "react";
 
+import heroPc from "/photos/hero-pc.jpg";
+import heroPcOffice from "/photos/hero-pc-office.jpg";
+import heroPcDaily from "/photos/hero-pc-daily.jpg";
+
 const SLIDE_DELAY = 5;
 
 interface HeroSlide {
@@ -12,17 +16,17 @@ const slides: HeroSlide[] = [
   {
     id: "hero-1",
     title: "Игровой системный блок",
-    photo: "/photos/hero-pc.jpg",
+    photo: heroPc,
   },
   {
     id: "hero-2",
     title: "Системный блок для работы с графикой",
-    photo: "/photos/hero-pc-office.jpg",
+    photo: heroPcOffice,
   },
   {
     id: "hero-3",
     title: "Системный блок для повседневной работы",
-    photo: "/photos/hero-pc-daily.jpg",
+    photo: heroPcDaily,
   },
 ];
 

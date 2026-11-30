@@ -1,5 +1,11 @@
 import type { ComponentType } from "@/shared/types";
 
+import CPUIcon from "/icons/CPUIcon.svg";
+import GPUIcon from "/icons/GPUIcon.svg";
+import RAMIcon from "/icons/RAMIcon.svg";
+import SSDIcon from "/icons/SSDIcon.svg";
+import PowerUnitIcon from "/icons/PowerUnitIcon.svg";
+
 interface NeededComponentProps {
   type: ComponentType;
   currentStep?: ComponentType;
@@ -7,11 +13,11 @@ interface NeededComponentProps {
 }
 
 const iconMap: Record<ComponentType, string> = {
-  процессор: "/icons/CPUIcon.svg",
-  видеокарта: "/icons/GPUIcon.svg",
-  "оперативная память": "/icons/RAMIcon.svg",
-  "жёсткий диск": "/icons/SSDIcon.svg",
-  "блок питания": "/icons/PowerUnitIcon.svg",
+  процессор: CPUIcon,
+  видеокарта: GPUIcon,
+  "оперативная память": RAMIcon,
+  "жёсткий диск": SSDIcon,
+  "блок питания": PowerUnitIcon,
 };
 
 const labelMap: Record<ComponentType, string> = {

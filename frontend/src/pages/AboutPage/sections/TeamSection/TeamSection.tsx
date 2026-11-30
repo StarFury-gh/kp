@@ -1,3 +1,8 @@
+import teamAleksey from "/photos/team-aleksey.jpg";
+import teamAnna from "/photos/team-anna.jpg";
+import teamDmitry from "/photos/team-dmitry.jpg";
+import teamMaria from "/photos/team-maria.jpg";
+
 interface TeamMember {
   name: string;
   role: string;
@@ -12,7 +17,7 @@ const Team: TeamMember[] = [
     role: "Инженер по сборке",
     description:
       "Собирает конфигурации, проверяет совместимость и подбирает оптимальные комплекты.",
-    photo: "/photos/team-aleksey.jpg",
+    photo: teamAleksey,
     alt: "Алексей Морозов — инженер по сборке",
   },
   {
@@ -20,7 +25,7 @@ const Team: TeamMember[] = [
     role: "Специалист по комплектующим",
     description:
       "Проверяет характеристики, сравнивает модели и помогает выбрать лучший вариант.",
-    photo: "/photos/team-anna.jpg",
+    photo: teamAnna,
     alt: "Анна Лебедева — специалист по комплектующим",
   },
   {
@@ -28,7 +33,7 @@ const Team: TeamMember[] = [
     role: "Тестирование систем",
     description:
       "Проверяет стабильность, производительность и готовность системы к работе.",
-    photo: "/photos/team-dmitry.jpg",
+    photo: teamDmitry,
     alt: "Дмитрий Волков — тестирование систем",
   },
   {
@@ -36,7 +41,7 @@ const Team: TeamMember[] = [
     role: "Поддержка клиентов",
     description:
       "Помогает разобраться с конфигурацией, ответить на вопросы и подобрать комплект.",
-    photo: "/photos/team-maria.jpg",
+    photo: teamMaria,
     alt: "Мария Соколова — поддержка клиентов",
   },
 ];
