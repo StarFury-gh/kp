@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 
+import CategoryCube from "@/assets/icons/CategoryCube.svg";
+
 interface Category {
   index: string;
   title: string;
@@ -49,7 +51,7 @@ function CategoryCard({ category }: { category: Category }) {
       className="flex flex-col gap-6 rounded-xl border border-border bg-bg-sec p-4 transition-colors hover:border-primary/50"
     >
       <div className="flex items-center justify-between">
-        <img src="/icons/CategoryCube.svg" alt="" />
+        <img src={CategoryCube} alt="" />
         <span className="font-mono text-xs text-tsecondary">
           {category.index}
         </span>

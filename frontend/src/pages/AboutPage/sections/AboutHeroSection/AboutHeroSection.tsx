@@ -1,6 +1,7 @@
 import { useNavigate } from "react-router-dom";
 
 import { Button } from "@/shared/ui";
+import aboutWorkshop from "@/assets/photos/about-workshop.jpg";
 
 function AboutHeroSection() {
   const navigate = useNavigate();
@@ -37,7 +38,7 @@ function AboutHeroSection() {
       {/* workshop photo */}
       <div className="w-full overflow-hidden rounded-2xl border border-border lg:w-[576px]">
         <img
-          src="/photos/about-workshop.jpg"
+          src={aboutWorkshop}
           alt="Мастерская по сборке компьютеров"
           className="h-72 w-full object-cover lg:h-[376px]"
         />

@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 
 import { Button, Checkbox, Input } from "@/shared/ui";
+import PersonIcon from "@/assets/icons/PersonIcon.svg";
 
 const socialProviders = ["Яндекс ID", "VK ID", "Google"];
 
@@ -26,7 +27,7 @@ function LoginForm(props: LoginFormProps) {
     >
       {/* form heading */}
       <div className="flex flex-col items-start gap-4">
-        <img src="/icons/PersonIcon.svg" alt="" />
+        <img src={PersonIcon} alt="" />
         <h2 className="heading-lg">Войти в аккаунт</h2>
         <p className="max-w-60 text-sm text-tsecondary">
           Сохраняйте сборки и следите за заказами.

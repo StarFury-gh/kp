@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 
 import { Button, Checkbox, Input } from "@/shared/ui";
+import CreatePersonIcon from "@/assets/icons/CreatePersonIcon.svg";
 
 const socialProviders = ["Яндекс ID", "VK ID", "Google"];
 const strengthSegments = [0, 1, 2, 3];
@@ -35,7 +36,7 @@ function RegisterForm(props: RegisterFormProps) {
     >
       {/* form heading */}
       <div className="flex flex-col items-start gap-4">
-        <img src="/icons/CreatePersonIcon.svg" alt="" />
+        <img src={CreatePersonIcon} alt="" />
         <h2 className="heading-lg">Создать аккаунт</h2>
         <p className="max-w-60 text-sm text-tsecondary">
           Сохраняйте конфигурации и возвращайтесь к ним в любое время.

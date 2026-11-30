@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 
+import LogoMark from "@/assets/icons/LogoMark.svg";
+
 interface BrandLogoProps {
   compact?: boolean;
 }
@@ -7,7 +9,7 @@ interface BrandLogoProps {
 function BrandLogo({ compact = false }: BrandLogoProps) {
   return (
     <Link to="/" className="flex items-center gap-2">
-      <img src="/icons/LogoMark.svg" alt="Логотип PCCRAFT" />
+      <img src={LogoMark} alt="Логотип PCCRAFT" />
       <span
         className={`text-2xl font-bold ${compact ? "hidden sm:inline" : ""}`}
       >

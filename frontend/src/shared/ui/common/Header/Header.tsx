@@ -3,6 +3,7 @@ import { Link, NavLink, useNavigate } from "react-router-dom";
 
 import BrandLogo from "../BrandLogo";
 import Button from "../Button";
+import CartIcon from "@/assets/icons/CartIcon.svg";
 
 interface HeaderLink {
   title: string;
@@ -88,7 +89,7 @@ function Header({ cartCount = 0 }: { cartCount?: number }) {
 
       <div className="flex items-center gap-4 lg:gap-6">
         <Link to="/cart" className="flex items-center gap-2">
-          <img src="/icons/CartIcon.svg" alt="Корзина" />
+          <img src={CartIcon} alt="Корзина" />
           <span className="font-mono text-xs text-primary">{cartCount}</span>
         </Link>
         <Button variant="secondary" onClick={() => navigate("/login")}>

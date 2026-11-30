@@ -1,5 +1,7 @@
 import type { ChangeEvent } from "react";
 
+import CheckboxChecked from "@/assets/icons/CheckboxChecked.svg";
+
 interface CheckboxProps {
   checked: boolean;
   onChange: (checked: boolean) => void;
@@ -27,7 +29,7 @@ function Checkbox({ checked, onChange, disabled = false }: CheckboxProps) {
       />
       {checked && (
         <img
-          src="/icons/CheckboxChecked.svg"
+          src={CheckboxChecked}
           alt=""
           className="absolute inset-0 size-full"
         />
