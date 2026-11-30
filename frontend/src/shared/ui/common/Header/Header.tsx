@@ -3,7 +3,7 @@ import { Link, NavLink, useNavigate } from "react-router-dom";
 
 import BrandLogo from "../BrandLogo";
 import Button from "../Button";
-import CartIcon from "@/assets/icons/CartIcon.svg";
+import CartIcon from "/icons/CartIcon.svg";
 
 interface HeaderLink {
   title: string;

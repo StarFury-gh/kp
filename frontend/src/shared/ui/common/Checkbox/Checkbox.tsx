@@ -1,6 +1,6 @@
 import type { ChangeEvent } from "react";
 
-import CheckboxChecked from "@/assets/icons/CheckboxChecked.svg";
+import CheckboxChecked from "/icons/CheckboxChecked.svg";
 
 interface CheckboxProps {
   checked: boolean;

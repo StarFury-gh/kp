@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-import LogoMark from "@/assets/icons/LogoMark.svg";
+import LogoMark from "/icons/LogoMark.svg";
 
 interface BrandLogoProps {
   compact?: boolean;

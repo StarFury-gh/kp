@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 
 import { Button, Checkbox, Input } from "@/shared/ui";
-import CreatePersonIcon from "@/assets/icons/CreatePersonIcon.svg";
+import CreatePersonIcon from "/icons/CreatePersonIcon.svg";
 
 const socialProviders = ["Яндекс ID", "VK ID", "Google"];
 const strengthSegments = [0, 1, 2, 3];

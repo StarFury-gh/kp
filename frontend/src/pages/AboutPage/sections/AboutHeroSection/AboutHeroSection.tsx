@@ -1,7 +1,7 @@
 import { useNavigate } from "react-router-dom";
 
 import { Button } from "@/shared/ui";
-import aboutWorkshop from "@/assets/photos/about-workshop.jpg";
+import aboutWorkshop from "/photos/about-workshop.jpg";
 
 function AboutHeroSection() {
   const navigate = useNavigate();

@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 
 import { Button, Checkbox, Input } from "@/shared/ui";
-import PersonIcon from "@/assets/icons/PersonIcon.svg";
+import PersonIcon from "/icons/PersonIcon.svg";
 
 const socialProviders = ["Яндекс ID", "VK ID", "Google"];
 

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-import CategoryCube from "@/assets/icons/CategoryCube.svg";
+import CategoryCube from "/icons/CategoryCube.svg";
 
 interface Category {
   index: string;
@@ -17,8 +17,7 @@ const categories: Category[] = [
   {
     index: "02",
     title: "Видеокарты",
-    description:
-      "NVIDIA GeForce и AMD Radeon для высокого FPS и детализации.",
+    description: "NVIDIA GeForce и AMD Radeon для высокого FPS и детализации.",
   },
   {
     index: "03",
