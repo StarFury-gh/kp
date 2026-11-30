@@ -11,6 +11,7 @@ import {
   AccountPage,
   CartPage,
   AboutPage,
+  HelpPage,
 } from "@/pages";
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
             <Route path="/account" element={<AccountPage />}></Route>
             <Route path="/cart" element={<CartPage />}></Route>
             <Route path="/about" element={<AboutPage />}></Route>
+            <Route path="/help" element={<HelpPage />}></Route>
           </Routes>
         </main>
       </PageWrapper>

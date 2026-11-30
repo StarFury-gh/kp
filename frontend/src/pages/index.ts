@@ -6,6 +6,7 @@ import RegisterPage from "./RegisterPage";
 import AccountPage from "./AccountPage";
 import CartPage from "./CartPage";
 import AboutPage from "./AboutPage";
+import HelpPage from "./HelpPage";
 
 export {
   ComponentsCatalog,
@@ -16,4 +17,5 @@ export {
   AccountPage,
   CartPage,
   AboutPage,
+  HelpPage,
 };

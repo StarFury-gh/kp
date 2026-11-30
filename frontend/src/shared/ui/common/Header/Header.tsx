@@ -12,7 +12,7 @@ interface HeaderLink {
 const NavLinks: HeaderLink[] = [
   { title: "Собрать ПК", to: "/constructor" },
   { title: "О нас", to: "/about" },
-  { title: "Поддержка" },
+  { title: "Поддержка", to: "/help" },
 ];
 
 function getLinkClass(active: boolean) {
